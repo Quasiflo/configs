@@ -1,0 +1,7 @@
+import "../hk.pkl" as hk
+import "../version.pkl" as version
+
+steps = new Mapping<String, hk.Step> {
+  ["[format] bazel"] = version.Builtins.buildifier_format
+  ["[lint] bazel"] = version.Builtins.buildifier_lint
+}
