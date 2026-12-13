@@ -198,6 +198,11 @@ template = "common/hk-common.pkl"
 extends = "hk"
 labels = ["common"]
 
+[templates.hk-bazel]
+template = "bazel/hk-bazel.pkl"
+extends = "hk"
+labels = ["bazel"]
+
 [templates.hk-cpp]
 template = "cpp/hk-cpp.pkl"
 extends = "hk"
