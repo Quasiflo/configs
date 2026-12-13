@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/Quasiflo/configs/compare/v0.3.1...v0.4.0) (2026-12-13)
+
+
+### Features
+
+* add bazel buildifier linting ([c5d4f42](https://github.com/Quasiflo/configs/commit/c5d4f42086f8e11d7bb79e8750352bd66a1865a1))
+
 ## [0.3.1](https://github.com/Quasiflo/configs/compare/v0.3.0...v0.3.1) (2026-10-05)
 
 
