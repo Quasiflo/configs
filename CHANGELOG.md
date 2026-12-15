@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/Quasiflo/configs/compare/v0.4.0...v0.4.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* preserve whitespace on patch & diff files ([d265051](https://github.com/Quasiflo/configs/commit/d2650512fdea76b67ced4f1914f59b9ef9399a51))
+
 ## [0.4.0](https://github.com/Quasiflo/configs/compare/v0.3.1...v0.4.0) (2026-12-13)
 
 
