@@ -62,6 +62,7 @@ backprop_ignore = [
   "go.goroot",
   "go.alternateTools",
   "swift.path",
+  "bazel.buildifierExecutable",
 ]
 backprop_ignore_values = ["files.exclude.*"]
 strategy = "merge_json"
