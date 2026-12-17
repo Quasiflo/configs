@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/Quasiflo/configs/compare/v0.4.1...v0.5.0) (2026-12-17)
+
+
+### Features
+
+* add bazel buildifier to backprop ignored paths ([43e74cb](https://github.com/Quasiflo/configs/commit/43e74cbcf925b4ccf9a9467a431bf212a79838f9))
+
 ## [0.4.1](https://github.com/Quasiflo/configs/compare/v0.4.0...v0.4.1) (2026-12-15)
 
 
