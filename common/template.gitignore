@@ -75,3 +75,7 @@ pitchfork.local.toml
 
 #! Fnox
 fnox.local.toml
+
+#! Opencode
+# Skills should be pinned & managed through mise, dart or other tools, not vendored manually
+.opencode/skills/**
